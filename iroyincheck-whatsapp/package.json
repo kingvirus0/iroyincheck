@@ -1,0 +1,16 @@
+{
+  "name": "iroyincheck-whatsapp",
+  "version": "1.0.0",
+  "description": "ÌròyìnCheck - worldwide fact-check bot for WhatsApp",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "cheerio": "^1.2.0",
+    "dotenv": "^17.4.2",
+    "qrcode": "^1.5.4"
+  }
+}

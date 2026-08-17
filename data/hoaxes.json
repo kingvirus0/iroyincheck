@@ -1,0 +1,281 @@
+{
+  "hoaxes": [
+    {
+      "id": 1,
+      "keywords": ["garlic", "corona", "cure", "covid", "remedy", "lemon", "ginger"],
+      "category": "health",
+      "verdict": "FALSE",
+      "explanations": {
+        "en": "There is no scientific evidence that garlic, lemon, or ginger cures COVID-19. These foods are healthy but are not a treatment for the virus. See a doctor for real treatment.",
+        "pidgin": "Garlic no fit cure Corona. This one na pure lie. Go see proper doctor abeg.",
+        "yoruba": "Alubosa ko le gbe Corona. Eyi ko se otito. Lo si oniwe laa-araw.",
+        "hausa": "Taphon ba za a gida corona. Wannan karya ne. Je ga likita.",
+        "igbo": "Ayaba anu efu efu coronavirus. Lie di eziokwu. Gaa ka dọkọta."
+      },
+      "source": "WHO / Dubawa",
+      "sourceUrl": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters",
+      "dateAdded": "2026-08-07",
+      "confidence": 0.95
+    },
+    {
+      "id": 2,
+      "keywords": ["japa", "scam", "visa", "abroad", "free", "ticket", "lottery"],
+      "category": "financial",
+      "verdict": "FALSE",
+      "explanations": {
+        "en": "Nobody gives away free visas or plane tickets. Claims offering free travel or lottery winnings in exchange for personal details are classic scams. Never share bank details or pay fees for a 'free' prize.",
+        "pidgin": "If e free, sef di scam. Nobody no go give you free visa or plane ticket. Be wise.",
+        "yoruba": "Baba o, ti o ba je free, scam ni. Eni ko na fun e visa fun free.",
+        "hausa": "Idan ya fi dan, shin karya ne. Babu wanda za a ba ka visa free.",
+        "igbo": "Ọ bụrụ na o kwere ekpere ekpere, ọ bụ ara ara. Onye na-enye free visa?"
+      },
+      "source": "ICIR / FBI",
+      "sourceUrl": "https://www.ic3.gov/Home/ScamAlerts",
+      "dateAdded": "2026-08-05",
+      "confidence": 0.92
+    },
+    {
+      "id": 3,
+      "keywords": ["5g", "corona", "spread", "virus", "tower", "radiation"],
+      "category": "health",
+      "verdict": "FALSE",
+      "explanations": {
+        "en": "5G networks do not spread COVID-19 or any virus. Viruses spread through respiratory droplets from person to person. 5G radiation is non-ionizing and not harmful in the way claimed.",
+        "pidgin": "5G no dey spread Corona. Na lie dem dey tell for social media. Virus dey spread for person to person.",
+        "yoruba": "5G ko le se Corona. Oju eti laarin aworan ti o so. Ayanfe ni ounje eyi.",
+        "hausa": "5G ba za a sanya corona. Wannan ne da akaidar. Shahada ta wajen wuta.",
+        "igbo": "5G aga-agwa ajọ aka coronavirus. Ọ bụ na akụkọ ndị mmadụ. Ọ bụ ọrịa."
+      },
+      "source": "AFP Fact Check / WHO",
+      "sourceUrl": "https://factcheck.afp.com/5g-does-not-spread-coronavirus",
+      "dateAdded": "2026-08-03",
+      "confidence": 0.97
+    },
+    {
+      "id": 4,
+      "keywords": ["chloroquine", "malaria", "cure", "covid", "prevention", "hydroxychloroquine"],
+      "category": "health",
+      "verdict": "MISLEADING",
+      "explanations": {
+        "en": "Chloroquine and hydroxychloroquine are NOT proven treatments or cures for COVID-19. Large clinical trials found no benefit, and misuse can be dangerous. They treat malaria, not the coronavirus.",
+        "pidgin": "Chloroquine no be proven cure for Corona. E fit work for malaria but no be say e dey work for Corona. Oya go test.",
+        "yoruba": "Chloroquine ko le se otito to gbe Corona. E le ye fun malaria, akoko ko le se fun Corona.",
+        "hausa": "Chloroquine ba a samu korona. Ya iyaye da malaria, amma ba a samu corona.",
+        "igbo": "Chloroquine abughi aga-aka coronavirus. O nwere na aka malaria, mana aka coronavirus."
+      },
+      "source": "ICIR / FDA",
+      "sourceUrl": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-cautions-against-use-hydroxychloroquine-or-chloroquine-covid-19-outside-hospital-setting-or",
+      "dateAdded": "2026-08-01",
+      "confidence": 0.9
+    },
+    {
+      "id": 5,
+      "keywords": ["bill gates", "vaccine", "microchip", "track", "population", "depopulation"],
+      "category": "political",
+      "verdict": "FALSE",
+      "explanations": {
+        "en": "Vaccines do not contain microchips and Bill Gates is not implanting trackers through them. This is a long-running conspiracy theory. Vaccines save lives and do not track people.",
+        "pidgin": "Bill Gates no dey put microchip for vaccine. Na lie wey dem dey spread for internet. Vaccine dey help person, no dey track.",
+        "yoruba": "Bill Gates ko le se microchip fun vaccine. Oju eti aworan ti o so. Vaccine le ye fun eniyan, ko le se itooro.",
+        "hausa": "Bill Gates ba za a sanya microphire domin vaccine. Wannan ne da akaidar. Vaccine za a iya amfani da mutum.",
+        "igbo": "Bill Gates abughi ese microchip na vaccine. Ọ bụ na akụkọ ndị mmadụ. Vaccine ga-esi na mmadụ, adịghị aka ọzọ."
+      },
+      "source": "Dubawa / Reuters",
+      "sourceUrl": "https://www.reuters.com/article/idUSKBN2A40CF",
+      "dateAdded": "2026-07-30",
+      "confidence": 0.96
+    },
+    {
+      "id": 6,
+      "keywords": ["election", "stolen", "rigged", "fraud", "vote", "voting", "ballot"],
+      "category": "political",
+      "verdict": "MISLEADING",
+      "explanations": {
+        "en": "Claims that an election was stolen are often based on unverified social media posts. Always wait for official results and court-verified outcomes before believing or sharing fraud claims.",
+        "pidgin": "Dem dey lie say election don steal. Wait make official result come out first before you believe any story.",
+        "yoruba": "Oro ti o so pe won ji ibo. Duro fun esi osise ki o to gbagbo.",
+        "hausa": "Zaben da aka yi an gaya maka. Jira sakamakon hukuma kafin ka amince.",
+        "igbo": "Akụkọ na-ekwu na ezuru votu. Chere nsonye gọọmentị tupu ị kwere."
+      },
+      "source": "Verify from official electoral bodies",
+      "sourceUrl": "https://dubawa.org/category/political/",
+      "dateAdded": "2026-08-06",
+      "confidence": 0.5
+    },
+    {
+      "id": 7,
+      "keywords": ["immune", "boost", "vitamin", "cure", "detox", "miracle"],
+      "category": "health",
+      "verdict": "MISLEADING",
+      "explanations": {
+        "en": "There is no miracle food or supplement that 'boosts' immunity enough to cure disease. Claims of miracle cures for serious illnesses are almost always unproven. Follow medical advice.",
+        "pidgin": "No food or supplement fit boost immunity to cure sickness. Oya take proper medical advice.",
+        "yoruba": "Ko si ounje ti o le mu agbara ara kuro. Gba imoran oniwe.",
+        "hausa": "Babu abincin da zai kara kariya da cuta. Bi shawarar likita.",
+        "igbo": "Enweghị nri na-enye ọgwụgwọ. Soro ndụmọdụ dọkịta."
+      },
+      "source": "Fact-check orgs (health)",
+      "sourceUrl": "https://www.health.harvard.edu/staying-healthy/how-to-boost-your-immune-system",
+      "dateAdded": "2026-08-02",
+      "confidence": 0.85
+    },
+    {
+      "id": 8,
+      "keywords": ["ceo", "giveaway", "crypto", "bitcoin", "doubling", "free money", "elon musk"],
+      "category": "financial",
+      "verdict": "FALSE",
+      "explanations": {
+        "en": "Fake 'crypto giveaways' claiming celebrities or CEOs will double your money are scams. Elon Musk and other public figures do not give away bitcoin. Never send crypto to 'receive' more.",
+        "pidgin": "Crypto giveaway na scam. Nobody go double your money. No send your crypto to anybody.",
+        "yoruba": "Crypto giveaway jẹ scam. Ko si ẹnikan ti o gba owo rẹ.",
+        "hausa": "Crypto giveaway na zamba. Babu wanda zai ninka kudinka.",
+        "igbo": "Crypto giveaway bụ aghụghọ. Onweghị onye ga-agbakwunye ego gị."
+      },
+      "source": "FTC / Action Fraud",
+      "sourceUrl": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-cryptocurrency-scams",
+      "dateAdded": "2026-07-28",
+      "confidence": 0.95
+    },
+    {
+      "id": 9,
+      "keywords": ["bank", "verify", "account", "otp", "pin", "atm", "card", "suspicious"],
+      "category": "financial",
+      "verdict": "FALSE",
+      "explanations": {
+        "en": "Banks never ask for your PIN, OTP, password, or card details over the phone, SMS, or WhatsApp. Anyone doing so is a scammer trying to steal your money. Hang up and call your bank's official number.",
+        "pidgin": "Bank no go ever ask you for your PIN or OTP for phone. Na scam. Hang up and call bank.",
+        "yoruba": "Bẹ́ǹkì kò ní béèrè PIN rẹ. Ẹni tó bá béèrè rẹ jẹ́ olè.",
+        "hausa": "Banki ba zai tambaye ka PIN ba. Wanda ya tambaye ka dan damfara ne.",
+        "igbo": "Ụlọ akụ anaghị ajụ PIN gị. Onye jụrụ gị bụ onye ohi."
+      },
+      "source": "FBI / Bank fraud advisories",
+      "sourceUrl": "https://www.fbi.gov/scams-and-safety/common-scams-and-crimes",
+      "dateAdded": "2026-07-25",
+      "confidence": 0.96
+    },
+    {
+      "id": 10,
+      "keywords": ["weather", "hurricane", "earthquake", "prediction", "apocalypse", "doomsday", "prophecy"],
+      "category": "social",
+      "verdict": "UNVERIFIED",
+      "explanations": {
+        "en": "Predictions of exact disaster dates or doomsday events circulating on social media are almost never real. Official meteorological and geological agencies cannot predict specific disaster dates days in advance.",
+        "pidgin": "Na lie dem dey tell say dem know di exact date of disaster. No body fit predict am.",
+        "yoruba": "Ko si eniti o le so ojo ti owo yo ti lo. Ko gbagbo iro.",
+        "hausa": "Babu wanda zai iya faɗi ranar bala'i. Kada ka yarda.",
+        "igbo": "Onweghi onye nwere ike ịkọ ụbọchị ọdachi. Ekwela nkwenye."
+      },
+      "source": "National weather/geological services",
+      "sourceUrl": "https://www.weather.gov/safety/hurricane",
+      "dateAdded": "2026-07-22",
+      "confidence": 0.4
+    },
+    {
+      "id": 11,
+      "keywords": ["disease", "outbreak", "cure", "spread", "rumor", "cough", "fever", "imported"],
+      "category": "health",
+      "verdict": "UNVERIFIED",
+      "explanations": {
+        "en": "Rumors about new disease outbreaks or secret cures spread fast online. Verify with the WHO, CDC, or your national health ministry before sharing. Most such posts are unverified or false.",
+        "pidgin": "Abeg check am well before you forward. WHO or government go announce real outbreak.",
+        "yoruba": "Jowo ye oro yi ku. WHO ni o ni alaye to ye.",
+        "hausa": "Don Allah bincike kafin ka aika. WHO za ta sanar da kamuwa.",
+        "igbo": "Biko nyochaa tupu ị kesaa. WHO ga-ekwuwapụta."
+      },
+      "source": "WHO / CDC",
+      "sourceUrl": "https://www.who.int/emergencies/diseases",
+      "dateAdded": "2026-07-20",
+      "confidence": 0.3
+    },
+    {
+      "id": 12,
+      "keywords": ["job", "recruitment", "salary", "vacancy", "apply", "registration", "free", "naija", "government"],
+      "category": "financial",
+      "verdict": "FALSE",
+      "explanations": {
+        "en": "Fake job and recruitment notices asking for registration fees, 'processing fees', or bank details are scams. Legitimate employers and government agencies never charge money for applications.",
+        "pidgin": "If dem ask you to pay for job, na scam. Government job no dey collect money for form.",
+        "yoruba": "Ti won ba ni ki o sanwo fun ise, scam ni. Ise ijoba ko gba owo.",
+        "hausa": "Idan sun ce ka biya don aiki, zamba ce. Aikin gwamnati ba ya karbar kudi.",
+        "igbo": "Ọ bụrụ na ha gwara gị kwụọ ụgwọ maka ọrụ, ọ bụ aghụghọ."
+      },
+      "source": "ICIR / Ministry advisories",
+      "sourceUrl": "https://www.icirnigeria.org/job-scams/",
+      "dateAdded": "2026-07-18",
+      "confidence": 0.93
+    },
+    {
+      "id": 13,
+      "keywords": ["deep fake", "ai", "photoshopped", "fake video", "doctored", "cloned voice"],
+      "category": "social",
+      "verdict": "UNVERIFIED",
+      "explanations": {
+        "en": "Videos and images can be AI-generated or edited. If a shocking clip seems too good to be true, check for AI-generation signs, reverse image search, and confirm with reputable news outlets before sharing.",
+        "pidgin": "Dem fit don use AI make that video. Check am well before you forward.",
+        "yoruba": "Wọn le ti lo AI lati ṣe fidio yẹn. Ṣayẹwo rẹ daradara.",
+        "hausa": "Ana iya yin amfani da AI don yin bidiyon. Bincika da kyau.",
+        "igbo": "Enwere ike iji AI mepụta vidiyo ahụ. Nyochaa nke ọma."
+      },
+      "source": "Media fact-checkers",
+      "sourceUrl": "https://www.poynter.org/ifcn/",
+      "dateAdded": "2026-07-15",
+      "confidence": 0.3
+    },
+    {
+      "id": 14,
+      "keywords": ["solar", "generator", "cheap", "discount", "investment", "ponzi", "guaranteed", "returns", "high yield"],
+      "category": "financial",
+      "verdict": "MISLEADING",
+      "explanations": {
+        "en": "Investment schemes promising guaranteed, unusually high returns (10%+ monthly) are almost always Ponzi schemes. Legitimate investments carry risk. If it sounds too good to be true, it likely is.",
+        "pidgin": "If dem promise you double money for short time, na Ponzi. Run comot.",
+        "yoruba": "Ti won ba se ileri owo pupo, ewu ni. Yago fun.",
+        "hausa": "Idan sun yi alkawarin riba mai yawa, hadari ne. Guje wa.",
+        "igbo": "Ọ bụrụ na ha kwere gị nnukwu uru, ọ bụ ihe egwu."
+      },
+      "source": "SEC advisories",
+      "sourceUrl": "https://www.sec.gov/oiea/investor-alerts-and-bulletins",
+      "dateAdded": "2026-07-12",
+      "confidence": 0.9
+    },
+    {
+      "id": 15,
+      "keywords": ["virus", "phone", "malware", "hack", "message", "police", "court", "arrest", "notification", "fine"],
+      "category": "social",
+      "verdict": "FALSE",
+      "explanations": {
+        "en": "Bogus 'your phone is infected' or 'arrest warrant / court fine' messages that ask you to pay or install something are scams. Police and courts do not notify you via random messages with payment demands.",
+        "pidgin": "Na scam. Police no go message you say you get arrest warrant and ask you to pay. Block am.",
+        "yoruba": "Eyi jẹ ẹtan. Ọlọpa ko ranṣẹ pẹlu owo-ori. Pa rẹ mọ.",
+        "hausa": "Wannan zamba ce. 'Yan sanda ba za su aika maka cikin haka ba.",
+        "igbo": "Nke a bụ aghụghọ. Ndị uwe ojii anaghị ezigara gị ụgwọ."
+      },
+      "source": "Cybercrime agencies",
+      "sourceUrl": "https://www.ic3.gov/Home/ScamAlerts",
+      "dateAdded": "2026-07-10",
+      "confidence": 0.94
+    },
+    {
+      "id": 16,
+      "keywords": ["granite", "gold", "mineral", "scam", "find", "treasure", "share", "deposit"],
+      "category": "financial",
+      "verdict": "FALSE",
+      "explanations": {
+        "en": "Claims of a 'partner to mine gold/granite and share profits' or needing a deposit to release treasure/mineral contracts are classic advance-fee scams. Never pay an upfront 'fee' to share in such deals.",
+        "pidgin": "Na advance-fee scam. If dem need money before deal, na scam.",
+        "yoruba": "Ẹtan ni. Ti won ba nilo owo ki o le se adehun, scam ni.",
+        "hausa": "Zamba ce. Idan sun buƙaci kuɗi kafin yarjejeniya, zamba ce.",
+        "igbo": "Ọ bụ aghụghọ. Ọ bụrụ na ha chọrọ ego tupu nkwekọrịta."
+      },
+      "source": "EFCC / IC3",
+      "sourceUrl": "https://www.ic3.gov/Home/ScamAlerts",
+      "dateAdded": "2026-07-08",
+      "confidence": 0.91
+    }
+  ],
+  "metadata": {
+    "totalHoaxes": 16,
+    "lastUpdated": "2026-08-07",
+    "languages": ["en", "pidgin", "yoruba", "hausa", "igbo"]
+  }
+}
